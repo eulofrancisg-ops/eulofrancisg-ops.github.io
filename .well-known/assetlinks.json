@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.eulofrancisg_ops.twa",
+        "sha256_cert_fingerprints": ["75:4C:19:F5:3C:2C:9E:36:C4:1D:D3:12:53:02:F1:A6:15:2A:3C:2F:94:B7:F1:E8:7D:9C:9C:C0:40:C2:F1:F7"]
+      }
+    }]
